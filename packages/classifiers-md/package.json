@@ -1,0 +1,14 @@
+{
+  "name": "dictem-classifiers-md",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fitted MD classifiers for Dictem",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    "./asset.rom": "./dist/classifiers-md.rom",
+    "./asset.json": "./dist/asset.json"
+  }
+}

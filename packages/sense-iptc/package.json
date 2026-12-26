@@ -1,0 +1,14 @@
+{
+  "name": "dictem-sense-iptc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reviewed sense annotations for Dictem",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    "./asset.rom": "./dist/sense-iptc-annotation-v3.rom",
+    "./asset.json": "./dist/asset.json"
+  }
+}

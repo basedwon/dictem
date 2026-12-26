@@ -1,0 +1,11 @@
+{
+  "name": "dictem-workspace",
+  "private": true,
+  "workspaces": [
+    "packages/dictem",
+    "packages/classifiers-md",
+    "packages/classifiers-lg",
+    "packages/dictionary-details",
+    "packages/sense-iptc"
+  ]
+}

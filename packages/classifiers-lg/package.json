@@ -1,0 +1,14 @@
+{
+  "name": "dictem-classifiers-lg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fitted LG classifiers for Dictem",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    "./asset.rom": "./dist/classifiers-lg.rom",
+    "./asset.json": "./dist/asset.json"
+  }
+}

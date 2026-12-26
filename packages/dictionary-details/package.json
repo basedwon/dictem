@@ -1,0 +1,14 @@
+{
+  "name": "dictem-dictionary-details",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dictionary details for Dictem",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    "./asset.rom": "./dist/dictionary-details.rom",
+    "./asset.json": "./dist/asset.json"
+  }
+}

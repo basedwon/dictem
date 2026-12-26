@@ -1,0 +1,85 @@
+{
+  "name": "dictem",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Dictionary, ROM81 analysis and IPTC/Nova/sector tagging",
+  "main": "./dist/index.cjs",
+  "browser": "./dist/browser.mjs",
+  "exports": {
+    ".": {
+      "browser": "./dist/browser.mjs",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./browser": "./dist/browser.mjs",
+    "./portable-manifest": "./dist/portable-manifest.json",
+    "./package.json": "./package.json",
+    "./dictionary": "./dist/entries/dictionary.cjs",
+    "./dictionary/projection": "./dist/entries/dictionary-projection.cjs",
+    "./dictionary/words": "./dist/entries/dictionary-words.cjs",
+    "./full-tagger": "./dist/entries/full-tagger.cjs",
+    "./iptc": "./dist/entries/iptc.cjs",
+    "./iptc/hybrid": "./dist/entries/iptc-hybrid.cjs",
+    "./iptc/lexical": "./dist/entries/iptc-lexical.cjs",
+    "./iptc/tier": "./dist/entries/iptc-tier.cjs",
+    "./lexical": "./dist/entries/lexical.cjs",
+    "./lexical/lookup": "./dist/entries/lexical-lookup.cjs",
+    "./lexical/schema": "./dist/entries/lexical-schema.cjs",
+    "./ontology": "./dist/entries/ontology.cjs",
+    "./portable": "./dist/entries/portable.cjs",
+    "./release-candidate": "./dist/entries/release-candidate.cjs",
+    "./runtime": "./dist/entries/runtime.cjs",
+    "./sense-context": "./dist/entries/sense-context.cjs",
+    "./sense-iptc": "./dist/entries/sense-iptc.cjs",
+    "./symbolic": "./dist/entries/symbolic.cjs",
+    "./symbolic/node": "./dist/entries/symbolic-node.cjs",
+    "./symbolic/words": "./dist/entries/symbolic-words.cjs",
+    "./taxonomy": "./dist/entries/taxonomy.cjs"
+  },
+  "bin": {
+    "dictem": "./dist/bin/dictem.cjs"
+  },
+  "files": [
+    "dist/"
+  ],
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "peerDependencies": {
+    "@emlet/loader": "0.1.0",
+    "emlet": "0.2.0",
+    "@desert-ant-labs/gist": "4.2.1"
+  },
+  "peerDependenciesMeta": {
+    "@emlet/loader": {
+      "optional": true
+    },
+    "emlet": {
+      "optional": true
+    },
+    "@desert-ant-labs/gist": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Basedwon <basedwon@tuta.com>",
+  "keywords": [
+    "ai",
+    "dictem",
+    "emlet",
+    "dictionary",
+    "lexicon",
+    "word-senses",
+    "semantic-search",
+    "word-embeddings",
+    "vector-search",
+    "classifier",
+    "iptc",
+    "nlp",
+    "offline",
+    "local-first"
+  ],
+  "license": "SEE LICENSE IN dist/LICENSE"
+}
